@@ -52,5 +52,3 @@ Gaming and hanging out with friends. Simple as that. 😄
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/keval309)
 
 ---
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=keval309&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
